@@ -1,0 +1,9 @@
+{
+  "projects": {
+    "default": "cacaoguard-40251",
+    "exit": "aplicativo-moniliasis",
+    "cacao": "cacaoguard-40251"
+  },
+  "targets": {},
+  "etags": {}
+}

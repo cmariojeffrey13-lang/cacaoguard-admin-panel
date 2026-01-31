@@ -1,0 +1,5 @@
+{
+  "name": "CacaoGuard Admin Panel",
+  "description": "Panel administrativo para la gestión y detección de Moniliasis en cultivos de cacao CCN-51.",
+  "requestFramePermissions": []
+}
